@@ -1,0 +1,10 @@
+.env
+*.db
+*.tmp
+__pycache__/
+.venv/
+storage/
+bot.db
+*.db-wal
+*.db-shm
+uploads/
